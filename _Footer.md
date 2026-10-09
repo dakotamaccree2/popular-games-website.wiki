@@ -1,0 +1,5 @@
+"Hello, travelers, builders, and players.
+Whether you stumbled onto this page looking for a quick fix to a hard boss, a map of hidden treasures, or a deep dive into the lore that kept you awake until 3:00 AM—welcome home.
+Every great game is more than just code on a screen. It is a world we build together. The developers gave us the canvas, the mechanics, and the mystery, but we are the ones who test the limits, discover the secret synergies, write the patch histories, and remember the lore when the official servers quiet down.
+This wiki doesn’t belong to any single person. It belongs to every player who ever wondered, 'How does this item work?' or 'What happened to that character?' It lives because you choose to type out a stat, update a table, or fix a typo so the next person has an easier journey.
+So dive in. Edit a page, add a screenshot, share what you know, or just read a story you haven't uncovered yet. Thank you for being part of the community, and let’s map out this world together."
